@@ -1,0 +1,12 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "pranavsivrem-cloud",
+    "id": 256584666
+  },
+  "description": "Axle Supply, a non-commercial AWS internship demo of a searchable sample parts catalog.",
+  "proxied": false,
+  "records": {
+    "CNAME": "d3vo83q869qr8b.cloudfront.net"
+  }
+}
