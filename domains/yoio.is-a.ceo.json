@@ -1,0 +1,14 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "bitchballout",
+    "email": "max928797@gmail.com",
+    "id": 331751656
+  },
+  "repo": "github.com/bitchballout/yoio-bot",
+  "description": "yoio: rule-based chatbot, no AI. Personal, free, non-commercial.",
+  "proxied": false,
+  "records": {
+    "CNAME": "yoio-2tq.pages.dev"
+  }
+}
