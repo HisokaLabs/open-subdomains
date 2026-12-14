@@ -1,0 +1,11 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "elowenmarsh",
+    "id": 368603816
+  },
+  "description": "Personal GitHub Pages site for Elowen Marsh.",
+  "records": {
+    "CNAME": "elowenmarsh.github.io"
+  }
+}
