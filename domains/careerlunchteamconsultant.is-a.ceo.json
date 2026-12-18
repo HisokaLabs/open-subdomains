@@ -1,0 +1,11 @@
+{
+  "domain": "careerlunchteamconsultant.is-a.ceo",
+  "owner": {
+    "username": "abdulrasheedcareerlunchteam-pixel"
+  },
+  "description": "Executive search consultant website for Ana Sullivan, C-Suite and senior leadership placement in Ireland, UK and USA.",
+  "repo": "https://github.com/abdulrasheedcareerlunchteam-pixel/careerlunchteamconsultant",
+  "records": {
+    "CNAME": "careerlunchteamconsultant.netlify.app"
+  }
+}
