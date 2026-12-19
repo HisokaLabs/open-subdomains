@@ -1,0 +1,11 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "m637885",
+    "email": "m637885@gmail.com"
+  },
+  "description": "Vercel ownership proof for iman.is-a.ceo.",
+  "records": {
+    "TXT": "vc-domain-verify=iman.is-a.ceo,6f81344e2d2aad089057"
+  }
+}
