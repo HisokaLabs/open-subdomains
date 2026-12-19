@@ -1,0 +1,11 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "m637885",
+    "email": "m637885@gmail.com"
+  },
+  "description": "Personal website of Iman.",
+  "records": {
+    "CNAME": "b614bd5e524ff0bb.vercel-dns-017.com."
+  }
+}
