@@ -1,0 +1,13 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "pat1337",
+    "id": 79756169
+  },
+  "description": "Personal Jellyfin media server on Tailscale",
+  "records": {
+    "A": [
+      "100.85.177.104"
+    ]
+  }
+}

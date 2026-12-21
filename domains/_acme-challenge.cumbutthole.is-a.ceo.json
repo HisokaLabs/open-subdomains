@@ -1,0 +1,11 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "pat1337",
+    "id": 79756169
+  },
+  "description": "ACME DNS-01 delegation for cumbutthole.is-a.ceo",
+  "records": {
+    "CNAME": "873a202b-f740-40db-86d8-0b38e0795e37.auth.acme-dns.io"
+  }
+}
