@@ -1,0 +1,12 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "ezcryptoin",
+    "id": 87752532
+  },
+  "repo": "github.com/ezcryptoin/veo3",
+  "description": "Personal VEO3 prompt builder tool.",
+  "records": {
+    "CNAME": "ezcryptoin.github.io"
+  }
+}
