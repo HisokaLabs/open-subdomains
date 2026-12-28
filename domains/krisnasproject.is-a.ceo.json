@@ -1,0 +1,10 @@
+{
+  "$schema": "../registry/schema.json",
+  "owner": {
+    "username": "royk6376-eng",
+    "email": "358354557+royk6376-eng@users.noreply.github.com",
+    "id": 358354557
+  },
+  "repo": "github.com/royk6376-eng/krisnasproject",
+  "description": "Krishna's Projects - personal hub for OmniChat and other open-source projects"
+}
